@@ -71,7 +71,7 @@
 - **禁止双冒号链接语法：** 不使用 AsciiDoc 风格的 `mini-memstick::`、`xref:file[文本]`、`link:file[文本]`，必须使用标准 Markdown 链接。
 - **禁止软换行：** 不使用行尾 `+`，所有段落在同一行内完成。
 - **脚注：** 使用 Markdown 脚注 `[^说明]`，放在引用它的段落后。
-- **图片：** 使用 Markdown 格式 `![替代文本](https://docs.freebsd.org/images/books/dev-model/<文件>)`，并在图前以加粗文字给出图题。
+- **图片：** 使用 Markdown 格式 `![替代文本](../.gitbook/assets/<文件>)`，并在图前以加粗文字给出图题。所有插图已本地化，统一存放于 `.gitbook/assets/`，不再引用上游 URL。
 
 ### 术语
 

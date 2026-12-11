@@ -51,6 +51,7 @@
 
 ## 第 7 章 工具
 
+* [7. 工具](di-7-zhang-gong-ju/7.-gong-ju.md)
 * [7.1. Git](di-7-zhang-gong-ju/7.1.-git.md)
 * [7.2. Bugzilla](di-7-zhang-gong-ju/7.2.-bugzilla.md)
 * [7.3. Mailman](di-7-zhang-gong-ju/7.3.-mailman.md)

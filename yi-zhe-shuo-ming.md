@@ -1,6 +1,6 @@
 # 译者说明
 
-本书是《FreeBSD 项目模型：开发模式》（A project model for the FreeBSD Project）的中文翻译，作者为 Niklas Saers（版权 2002-2005）。
+本书是《FreeBSD 项目模型：开发模式》（A project model for the FreeBSD Project）的中文翻译，作者为 Niklas Saers（版权 2002—2005）。
 
 ## 翻译基准
 
@@ -28,4 +28,4 @@
 
 ## 许可
 
-本书原文版权归 Niklas Saers 所有（2002-2005），按 BSD 2-Clause 许可条款发布，全文见 [LICENSE](LICENSE)。本项目的中文翻译同样以 BSD 2-Clause 许可发布。
+本书原文版权归 Niklas Saers 所有（2002—2005），按 BSD 2-Clause 许可条款发布，全文见 [LICENSE](LICENSE)。本项目的中文翻译同样以 BSD 2-Clause 许可发布。

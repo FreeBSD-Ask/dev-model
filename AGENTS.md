@@ -31,7 +31,7 @@
 - 章节目录遵循 `di-X-zhang-<主题>/` 命名模式（拼音 slug）。
 - 每节为独立 `.md` 文件，如 `di-2-zhang-ding-yi/2.1.-huo-dong.md`。
 - 前言在 `qian-yan/`，参考文献在 `fu-lu-a-can-kao-wen-xian/`。
-- 全书共 8 章，中文章号与英文原版 1:1 对应。
+- 全书共 8 章，中文章号与英文原版一一对应。
 - `.gitbook/assets/` — GitBook 静态资源（logo 等）。
 
 ### 标题管理（关键约束）
